@@ -6,8 +6,6 @@
 **Market:** Nigeria  
 **Product Stage:** Launched
 
----
-
 ## 01. The Things I Could No Longer Unsee
 
 Before working on Flashboord, billboards were simply part of my environment. I would see them, sometimes acknowledge the advertisements, and move on.
@@ -21,8 +19,6 @@ Out-of-home (OOH) advertising has an interesting way of influencing people. It d
 Behind that experience is an entire industry whose operations I became increasingly interested in understanding.
 
 **How could an industry with such a visible presence operate through processes that were often so difficult to navigate?**
-
----
 
 ## 02. The Problem and Product Vision
 
@@ -42,8 +38,6 @@ The vision was to make outdoor advertising more accessible and easier to navigat
 
 Building the platform was one challenge. Convincing an established industry to adopt it was another.
 
----
-
 ## 03. Understanding the Industry Before Building
 
 We engaged experienced OOH practitioners, media owners and industry decision-makers to understand their operations.
@@ -62,7 +56,6 @@ My product development responsibilities included translating business requiremen
 
 The objective was to ensure that what we were building addressed actual industry needs.
 
----
 
 ## 04. The Abuja Billboard: When the Marketplace Wasn't Enough
 
@@ -88,7 +81,6 @@ It was a practical lesson in marketplace liquidity.
 
 A marketplace cannot consistently deliver value to buyers without sufficient relevant supply. At the same time, media owners need a compelling reason to participate.
 
----
 
 ## 05. Taking the Product to Market
 
@@ -112,7 +104,7 @@ Through these efforts, I successfully onboarded approximately ten media owners a
 
 Some media owners completed their listings independently, including a representative of Wumora Media Limited. Others required my assistance.
 
-Fulam also completed the listing of advertising sites following onboarding.
+Folham also completed the listing of advertising sites following onboarding.
 
 This taught me the difference between acquiring a user and activating one.
 
@@ -122,7 +114,6 @@ Meaningful activation required media owners to participate in the marketplace.
 
 It also raised an important question about scalability: could media owners independently maintain their inventory without continuous assistance from our team?
 
----
 
 ## 06. Understanding Demand After Launch
 
@@ -140,7 +131,6 @@ Generating enquiries was encouraging, but enquiries alone were not enough to det
 
 The more important question was whether customers could find what they needed and progress towards booking advertising spaces.
 
----
 
 ## 07. Exploring Opportunities Beyond Billboards
 
@@ -157,8 +147,6 @@ These conversations raised questions about whether our existing inventory struct
 Rather than assuming that a workflow designed for traditional billboards would work for every advertising format, we needed to understand the specific requirements of these businesses.
 
 It reinforced my belief that product expansion should be informed by genuine customer needs.
-
----
 
 ## 08. Product Challenges and Strategic Trade-offs
 
@@ -185,7 +173,6 @@ These requests could help the product team identify underserved locations and pr
 
 Sometimes, the next product investment should not be another feature. It should be improving participation in the features that already exist.
 
----
 
 ## 09. My Contributions and Outcomes
 
@@ -205,7 +192,6 @@ Although I am no longer part of Flashboord, some customers I previously onboarde
 
 While these interactions do not establish continued platform usage or customer retention, they demonstrate lasting customer relationships and continued interest in the product.
 
----
 
 ## 10. How I Would Measure Success
 
@@ -225,7 +211,6 @@ My primary focus would be whether media buyers can consistently discover suitabl
 
 These are proposed success metrics rather than reported performance results.
 
----
 
 ## 11. Building Products That Deserve to Exist
 
@@ -249,7 +234,6 @@ That experience strengthened my belief in the problem we were addressing.
 
 I believe answering that question is one of the most important responsibilities of a Product Manager.
 
----
 
 ## 12. Personal Reflection
 
@@ -269,7 +253,6 @@ The experience continues to shape how I approach product management and the ques
 
 **Will people actually change how they do things because we built it?**
 
----
 
 **Nanret Kromtit**  
 Product Manager | Product Strategy | User Research | Data Analytics
