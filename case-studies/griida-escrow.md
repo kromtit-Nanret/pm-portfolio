@@ -1,8 +1,8 @@
-# Grida — The Escrow Paradox: Building Trust Without Creating Friction
+# Griida — The Escrow Paradox: Building Trust Without Creating Friction
 
 **Author:** Nanret Kromtit  
-**Company:** Cue Digital Solution  
-**Role:** Product Manager Intern  
+**Company:** Griida
+**Role:** Product Manager Intern / Part PM  
 **Industry:** Fintech | Digital Payments | Social Commerce  
 **Project Stage:** Product Discovery and Requirements Definition
 
