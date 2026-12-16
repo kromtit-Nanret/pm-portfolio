@@ -2,7 +2,7 @@
 
 **Author:** Nanret Kromtit  
 **Company:** Griida
-**Role:** Product Manager Intern / Part PM  
+**Role:** Product Manager   
 **Industry:** Fintech | Digital Payments | Social Commerce  
 **Project Stage:** Product Discovery and Requirements Definition
 
